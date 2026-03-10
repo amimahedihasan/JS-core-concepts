@@ -1,0 +1,31 @@
+/*
+
+JavaScript Increment (++) and Decrement (--) Operators
+
+1️ Increment (++)
+   - a++ → Post-increment: value is used first, then increased by 1
+   - ++a → Pre-increment: value is increased by 1 first, then used
+
+2️ Decrement (--)
+   - b-- → Post-decrement: value is used first, then decreased by 1
+   - --b → Pre-decrement: value is decreased by 1 first, then used
+*/
+
+let a = 5;
+
+// Post-increment
+a++  // a becomes 6, but value before increment = 5 (if used in expression)
+// console.log(a++)  // would print 6, then increment a to 7
+
+// Pre-increment
+console.log(++a)  // increment first: a = 7, then print 7
+console.log(a)    // current value of a = 7
+
+let b = 10;
+
+// Post-decrement
+b--  // b becomes 9, value before decrement = 10
+
+// Pre-decrement
+console.log(--b)  // decrement first: b = 8, then print 8
+console.log(b)    // current value of b = 8
